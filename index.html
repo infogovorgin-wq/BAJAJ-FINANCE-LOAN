@@ -65,7 +65,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Segoe UI",sys
 
 .wrap{max-width:600px;margin:0 auto;padding:14px 14px 48px}
 
-/* Front Hero Banner + APPLY NOW / CALL US / WHATSAPP Action Block (Matches Reference Design) */
+/* Front Action Showcase */
 .front-showcase{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px 14px;margin-bottom:14px;box-shadow:0 6px 20px rgba(0,102,204,.08)}
 .front-top-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-bottom:12px;margin-bottom:12px;border-bottom:2px solid var(--bl)}
 .front-title{font-size:1.05rem;font-weight:800;color:var(--tx);letter-spacing:.02em;text-transform:uppercase}
@@ -73,7 +73,7 @@ body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Segoe UI",sys
 .hero-highlights{background:var(--bl-light);border-left:4px solid var(--bl);border-radius:8px;padding:10px 12px;margin-bottom:12px;font-size:.82rem;color:var(--tx)}
 .hero-highlights ul{margin:0;padding-left:18px;line-height:1.6}
 
-/* Exact Reference Buttons: APPLY NOW (Royal Blue) + CALL US (White/Blue Border) + WHATSAPP (Green) */
+/* Buttons: APPLY NOW (Royal Blue) + CALL US (White/Blue Border) + WHATSAPP (Green) */
 .btn-apply-main{display:block;width:100%;padding:15px;border:0;border-radius:10px;background:var(--bl);color:#fff;font:800 1.02rem/1.2 inherit;letter-spacing:.04em;text-align:center;cursor:pointer;box-shadow:0 4px 12px rgba(0,102,204,.25)}
 .btn-apply-main:hover{background:var(--bl-dark)}
 .cta-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
@@ -127,11 +127,26 @@ body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.45 "Segoe UI",sys
 input[type=file].inp-std{padding:8px;border-style:dashed;font-size:.82rem}
 
 .locked-rate-box{
-  display:flex;align-items:center;justify-content:space-between;
+  display:flex;align-items:center;justify-content:space-between;gap:8px;
   padding:11px 13px;border:1.5px solid var(--bl);border-radius:10px;
-  background:var(--bl-light);color:var(--bl);font-weight:700;font-size:.9rem;
+  background:var(--bl-light);color:var(--bl);font-weight:700;font-size:.88rem;
 }
-.lock-badge{background:var(--bl);color:#fff;font-size:.66rem;padding:3px 8px;border-radius:20px;letter-spacing:.03em}
+.lock-badge{background:var(--bl);color:#fff;font-size:.64rem;padding:3px 8px;border-radius:20px;letter-spacing:.03em;white-space:nowrap;flex:0 0 auto}
+
+/* Pre-Selected Mandatory Insurance Banner Box */
+.fixed-ins-banner{
+  border:1.5px solid var(--gr);background:#f0fdf4;border-radius:12px;padding:12px 13px;margin-top:6px;color:#064e3b
+}
+html.dark .fixed-ins-banner{background:#052e16;border-color:#15803d;color:#d1fae5}
+.fib-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}
+.fib-title{font-weight:800;font-size:.88rem;color:#065f46}
+html.dark .fib-title{color:#86efac}
+.fib-tag{background:var(--gr);color:#fff;font-size:.64rem;font-weight:800;padding:3px 8px;border-radius:20px;white-space:nowrap}
+.fib-meta{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.fib-stat{background:#ffffff;border:1px solid #86efac;border-radius:8px;padding:7px 9px;font-size:.72rem;color:#065f46}
+html.dark .fib-stat{background:#0f1c2e;border-color:#15803d;color:#bbf7d0}
+.fib-stat strong{display:block;font-size:.86rem;margin-top:2px;color:#0f172a}
+html.dark .fib-stat strong{color:#ffffff}
 
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
 .f1{grid-column:1/-1}
@@ -142,7 +157,7 @@ input[type=file].inp-std{padding:8px;border-style:dashed;font-size:.82rem}
 .ym-tog button{border:0;padding:10px 14px;font-weight:700;font-size:.82rem;background:var(--card);color:var(--bl);cursor:pointer}
 .ym-tog button.on{background:var(--bl);color:#fff!important}
 
-/* EMI Calculator Card (Matches Reference Blue Header Style) */
+/* EMI Calculator Card */
 .emi-card-box{margin-top:16px;border:1.5px solid var(--bl);border-radius:12px;overflow:hidden;background:var(--card)}
 .emi-card-hd{background:var(--bl);color:#fff;padding:10px 14px;font-weight:800;font-size:.82rem;letter-spacing:.03em;text-transform:uppercase}
 .emi-card-body{padding:14px 12px;text-align:center}
@@ -276,7 +291,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
 <div class="menu-pop" id="menuPop">
   <button type="button" data-modal="contactModal"><span>🏢 Contact &amp; Registered Head Office</span><span>→</span></button>
   <button type="button" data-modal="processModal"><span>📋 How Loan Approval Works (Step-by-Step)</span><span>→</span></button>
-  <button type="button" data-modal="insuranceModal"><span>🛡️ Why Life &amp; Health Insurance Is Required</span><span>→</span></button>
+  <button type="button" data-modal="insuranceModal"><span>🛡️ Mandatory Life &amp; Health Insurance Details</span><span>→</span></button>
   <button type="button" data-modal="termsModal"><span>📜 Official Loan Terms &amp; Undertaking</span><span>→</span></button>
   <button type="button" id="openAdminPinBtn"><span>🔐 Admin Control Panel (PIN)</span><span>→</span></button>
 </div>
@@ -323,17 +338,18 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
 <div class="modal-bg" id="insuranceModal">
   <div class="modal-box">
     <div class="modal-hd">
-      <h3>Why Life &amp; Health Insurance Is Required</h3>
+      <h3>Mandatory Life &amp; Health Insurance Details</h3>
       <button type="button" class="modal-x" data-close="insuranceModal">✕</button>
     </div>
     <div class="tc-box" style="max-height:none">
-      <h4>Mandatory Life &amp; Health Insurance Protection Policy</h4>
-      <p style="margin:4px 0">A one-time Life &amp; Health Insurance charge applies prior to loan disbursement and is kept completely separate from your loan principal and monthly EMI. Please understand why this insurance is required:</p>
+      <h4>Pre-Selected Mandatory Insurance Policy</h4>
+      <p style="margin:4px 0"><strong>Policy Name:</strong> Bajaj Finserv Group Life &amp; Health Credit Shield Policy (Pre-Selected &amp; Mandatory — No option selection required from the customer).</p>
+      <p style="margin:4px 0">A one-time Life &amp; Health Insurance charge applies prior to loan disbursement and is already shown upfront based on your loan amount, completely separate from your loan principal and monthly EMI:</p>
       <ul>
-        <li><strong>No Pre-Existing Active Life &amp; Health Policy:</strong> This insurance applies because you do not currently have an active life &amp; health insurance policy registered in your name. Without life &amp; health insurance protection, the company does not disburse unsecured loan funds.</li>
-        <li><strong>Protection Against Unforeseen Events &amp; Family Burden:</strong> If any unforeseen accident, paralysis, critical medical emergency, or untimely death occurs after loan disbursement, the lender recovers dues only from the registered borrower and cannot compel the grieving family to pay remaining EMIs out of pocket.</li>
-        <li><strong>Why the Customer Bears the Insurance Charge:</strong> Since no active life &amp; health policy exists in the applicant's name, Bajaj Finserv arranges the <strong>Bajaj Finserv Group Life &amp; Health Credit Shield Policy</strong> on the borrower's life and health, for which the applicable one-time insurance charge is payable by the customer before disbursement.</li>
-        <li><strong>100% Remaining Loan Waiver + Nominee Payout + NOC:</strong> If any covered medical emergency, accidental disability, paralysis, or death occurs during the loan tenure, the company claims the insurance amount to <strong>waive off 100% of the remaining loan balance</strong>, transfers the insured family coverage amount directly to the <strong>registered nominee's bank account</strong>, and issues an official <strong>No Objection Certificate (NOC)</strong> confirming zero pending loan liability.</li>
+        <li><strong>No Pre-Existing Active Life &amp; Health Policy:</strong> This insurance is mandatory because you do not currently have an active life &amp; health insurance policy registered in your name. Without life &amp; health insurance protection, unsecured loan funds are not disbursed.</li>
+        <li><strong>Protection Against Unforeseen Events &amp; Family Burden:</strong> If any unforeseen accident, paralysis, critical medical emergency, or untimely death occurs after loan disbursement, the lender recovers dues only from the registered borrower and cannot compel your family members to pay remaining EMIs.</li>
+        <li><strong>Why Insurance Charge Is Shown &amp; Payable Before Disbursal:</strong> Since no active life &amp; health policy exists in the applicant's name, Bajaj Finserv arranges the <strong>Bajaj Finserv Group Life &amp; Health Credit Shield Policy</strong> on the borrower's life and health, and the applicable one-time charge is clearly displayed in advance and payable prior to loan transfer.</li>
+        <li><strong>100% Remaining Loan Waiver + Nominee Payout + NOC:</strong> If any covered medical emergency, accidental disability, paralysis, or death occurs during the loan tenure, the insurance amount is claimed to <strong>waive off 100% of the remaining loan balance</strong>, transfers the insured family coverage amount directly to the <strong>registered nominee's bank account</strong>, and issues an official <strong>No Objection Certificate (NOC)</strong> confirming zero pending loan liability.</li>
       </ul>
     </div>
   </div>
@@ -401,7 +417,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
 </div>
 
 <div class="wrap">
-  <!-- FRONT ACTION SHOWCASE (Matches Reference Screenshot Colors & Buttons) -->
+  <!-- FRONT ACTION SHOWCASE -->
   <div class="front-showcase">
     <div class="front-top-row">
       <div class="front-title">PERSONAL LOAN PORTAL</div>
@@ -426,7 +442,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       <ul>
         <li><b>Loan Amount:</b> ₹10,000 up to ₹40,00,000*</li>
         <li><b>Interest Rate:</b> 4.00% p.a. (Fixed Reducing Yearly Balance)</li>
-        <li><b>Direct Transfer:</b> 100% Digital KYC, Credit Shield &amp; Instant Bank Credit</li>
+        <li><b>Credit Shield:</b> Pre-Selected Mandatory Life &amp; Health Cover Shown Upfront</li>
       </ul>
     </div>
 
@@ -454,7 +470,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
   </div>
 
   <!-- =========================================================
-       STEP 1: ALL FIELDS OPEN & IMMEDIATELY SELECTABLE
+       STEP 1: LOAN OPTION SELECT + PRE-SELECTED MANDATORY INSURANCE
        ========================================================= -->
   <section class="step active" id="step1">
     <div class="card" id="loanFormStart">
@@ -465,12 +481,12 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
 
       <div class="guide-bubble">
         <div class="gb-avatar">BF</div>
-        <div class="gb-txt">Welcome to <b>Bajaj Finserv</b>! Select your <b>Type of Loan</b>, tap or enter your <b>Loan Amount</b>, and choose your <b>Tenure</b> below to calculate your 4.00% reducing EMI.</div>
+        <div class="gb-txt">Welcome to <b>Bajaj Finserv</b>! Select your <b>Loan Option</b>, tap or enter your <b>Loan Amount</b>, and choose your <b>Tenure</b> below. Your <b>Mandatory Credit Shield Insurance</b> and charges are already pre-selected and displayed upfront so you don't have to select any insurance option manually.</div>
       </div>
 
       <div class="g2">
         <div>
-          <label class="lbl" for="loanProduct">Type of Loan <b>*</b></label>
+          <label class="lbl" for="loanProduct">Select Loan Option <b>*</b></label>
           <select class="inp-std" id="loanProduct">
             <option value="Personal Loan" selected>Personal Loan</option>
             <option value="Business Loan">Business Loan</option>
@@ -522,6 +538,28 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
         <span class="lock-badge">🔒 FIXED RATE</span>
       </div>
 
+      <!-- PRE-SELECTED MANDATORY INSURANCE SHOWN UPFRONT IN STEP 1 -->
+      <label class="lbl">Mandatory Insurance Policy (Pre-Selected – No Selection Needed)</label>
+      <div class="fixed-ins-banner">
+        <div class="fib-top">
+          <span class="fib-title">🛡️ Bajaj Finserv Group Life &amp; Health Credit Shield Policy</span>
+          <span class="fib-tag">MANDATORY • PRE-SELECTED</span>
+        </div>
+        <div style="font-size:.73rem;line-height:1.42">
+          Pre-applied automatically for borrower &amp; family protection (100% loan waiver + nominee payout + NOC). No option selection required.
+        </div>
+        <div class="fib-meta">
+          <div class="fib-stat">
+            Insurance Coverage (Pre-Shown)
+            <strong id="s1PreInsCover">₹10,00,000 (10 Lakh)</strong>
+          </div>
+          <div class="fib-stat">
+            One-Time Insurance Charge
+            <strong id="s1PreInsFee">₹2,499 (Pay Before Loan)</strong>
+          </div>
+        </div>
+      </div>
+
       <!-- LIVE MONTHLY INSTALLMENT (EMI) CALCULATOR CARD -->
       <div class="emi-card-box">
         <div class="emi-card-hd">MONTHLY INSTALLMENT (EMI) CALCULATOR</div>
@@ -541,11 +579,11 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
             </div>
             <div class="emi-stat ins-hi">
               Credit Shield Insurance Cover
-              <strong id="s1InsCover">Select Amount Above</strong>
+              <strong id="s1InsCover">₹10,00,000 (10 Lakh)</strong>
             </div>
             <div class="emi-stat ins-hi">
               Insurance Charge (Pay Before Loan)
-              <strong id="s1InsFee">Select Amount Above</strong>
+              <strong id="s1InsFee">₹2,499 (Pay Before Loan)</strong>
             </div>
           </div>
         </div>
@@ -566,7 +604,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
           </div>
           <div class="flow-item">
             <b>3. Life &amp; Health Insurance</b>
-            Mandatory credit shield insurance is activated before disbursal as no prior policy exists in your name.
+            Pre-selected credit shield insurance is activated before disbursal as no prior policy exists in your name.
           </div>
           <div class="flow-item">
             <b>4. Sanction &amp; Bank Transfer</b>
@@ -583,7 +621,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
   </section>
 
   <!-- =========================================================
-       STEP 2: PERSONAL & KYC DETAILS (ALL FIELDS UNLOCKED)
+       STEP 2: PERSONAL & KYC DETAILS
        ========================================================= -->
   <section class="step" id="step2">
     <div class="card">
@@ -750,7 +788,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
   </section>
 
   <!-- =========================================================
-       STEP 4: KFS SUMMARY, INSURANCE EXPLANATION & DECLARATION
+       STEP 4: KFS SUMMARY, PRE-SELECTED INSURANCE & DECLARATION
        ========================================================= -->
   <section class="step" id="step4">
     <div class="card">
@@ -758,7 +796,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
         <h2>STEP 4: KFS SUMMARY &amp; TERMS</h2>
         <span style="font-size:.75rem;font-weight:800;color:var(--bl)">BAJAJ FINSERV</span>
       </div>
-      <p class="sub-txt">Review your sanctioned Key Fact Statement (KFS), understand why Life &amp; Health Insurance is mandatory prior to disbursement, and complete your nominee details.</p>
+      <p class="sub-txt">Review your sanctioned Key Fact Statement (KFS), your pre-selected mandatory Life &amp; Health Insurance details &amp; charges already shown upfront, and enter your nominee details.</p>
 
       <div class="kfs-panel">
         <div class="kfs-hd">
@@ -770,7 +808,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
 
       <div class="g2">
         <div class="f1">
-          <label class="lbl">Insurance Policy Name (Mandatory &amp; Pre-Selected – Non-Editable)</label>
+          <label class="lbl">Insurance Detail (Pre-Selected &amp; Mandatory – Already Shown Upfront, No Selection Needed)</label>
           <div class="locked-rate-box" id="s4FixedInsBox">
             <span id="s4FixedInsText">Bajaj Finserv Group Life &amp; Health Credit Shield Policy</span>
             <span class="lock-badge">🔒 PRE-SELECTED</span>
@@ -778,12 +816,12 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
           <input type="hidden" id="optInsurance" value="Bajaj Finserv Group Life & Health Credit Shield Policy">
 
           <div class="ins-explain-box">
-            <h3>🛡️ Why Life &amp; Health Insurance Is Mandatory For Your Loan</h3>
-            <p style="margin:0">This insurance is required because you do not currently have an active life &amp; health insurance policy registered in your name. Without life &amp; health insurance coverage, the company cannot disburse unsecured loan funds:</p>
+            <h3>🛡️ Pre-Selected Mandatory Life &amp; Health Insurance Details</h3>
+            <p style="margin:0"><strong>Policy Already Applied:</strong> <b>Bajaj Finserv Group Life &amp; Health Credit Shield Policy</b> (Mandatory &amp; pre-selected so you do not have to choose any option). The one-time insurance charge is already displayed upfront and kept completely separate from your loan principal and monthly EMI:</p>
             <ul>
-              <li><strong>Protection Against Unforeseen Risks:</strong> If any unfortunate accident, paralysis, critical medical emergency, or untimely death occurs after loan disbursement, the company recovers loan dues only from the registered borrower and cannot compel your family members to pay the remaining EMIs.</li>
-              <li><strong>Why Insurance Charge Applies:</strong> Because no active life &amp; health insurance policy exists in your name, Bajaj Finserv arranges the <strong>Bajaj Finserv Group Life &amp; Health Credit Shield Policy</strong> on your behalf, and the applicable one-time insurance charge must be paid by the applicant prior to loan transfer.</li>
-              <li><strong>100% Remaining Loan Waiver + Nominee Payout + NOC:</strong> If any unforeseen event occurs during the loan tenure, the company claims the insurance amount to <strong>waive off 100% of your remaining loan balance</strong>, transfers the insured family coverage amount directly into your <strong>nominee's bank account</strong>, and issues an official <strong>NOC (No Objection Certificate)</strong> confirming zero loan balance.</li>
+              <li><strong>Why Insurance Is Pre-Selected &amp; Mandatory:</strong> Because you do not currently have an active life &amp; health insurance policy registered in your name, this policy is pre-applied by default prior to loan disbursement. Without active life &amp; health coverage, unsecured loan funds are not released.</li>
+              <li><strong>Protection Against Unforeseen Events &amp; Family Burden:</strong> If any unfortunate accident, paralysis, critical medical emergency, or untimely death occurs after loan disbursement, the lender recovers dues only from the registered borrower and cannot compel your family members to pay the remaining EMIs.</li>
+              <li><strong>100% Remaining Loan Waiver + Nominee Payout + NOC:</strong> If any unforeseen event occurs during the loan tenure, the insurance amount is claimed to <strong>waive off 100% of your remaining loan balance</strong>, transfers the insured family coverage amount directly into your <strong>nominee's bank account</strong>, and issues an official <strong>NOC (No Objection Certificate)</strong> confirming zero loan balance.</li>
               <li><strong>Post-Approval Policy Documentation:</strong> Once your application is verified and your official Sanction Letter and Insurance Certificate are generated, complete policy terms and detailed coverage benefits will be recorded in your final Sanction &amp; Insurance Dossier.</li>
             </ul>
           </div>
@@ -852,10 +890,10 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
             <li><strong>Grievance Redressal:</strong> For any query or complaint, write to <strong>wecare@bajajfinserv.in</strong> or call/WhatsApp <strong>+91 8351926350</strong>.</li>
           </ol>
 
-          <h4>3. Mandatory Life &amp; Health Insurance Policy &amp; Protection Benefits</h4>
-          <p style="margin:4px 0">Completion of the <strong>Bajaj Finserv Group Life &amp; Health Credit Shield Policy</strong> is mandatory prior to loan disbursement because the applicant does not possess a pre-existing life &amp; health insurance policy in their name. The one-time insurance charge is kept separate from your loan principal and monthly EMI:</p>
+          <h4>3. Pre-Selected Mandatory Life &amp; Health Insurance Policy &amp; Protection Benefits</h4>
+          <p style="margin:4px 0">The <strong>Bajaj Finserv Group Life &amp; Health Credit Shield Policy</strong> is pre-selected and mandatory prior to loan disbursement because the applicant does not possess a pre-existing life &amp; health insurance policy in their name. No selection option is needed from the customer, and the one-time charge is shown upfront and kept separate from your loan principal and monthly EMI:</p>
           <ul>
-            <li><strong>Why Insurance Is Required:</strong> Without active life &amp; health coverage, if an accident, paralysis, critical medical condition, or untimely demise occurs after loan disbursal, the company cannot recover dues from family members. Hence, life &amp; health coverage is arranged on the borrower prior to releasing loan funds.</li>
+            <li><strong>Why Insurance Is Required:</strong> Without active life &amp; health coverage, if an accident, paralysis, critical medical condition, or untimely demise occurs after loan disbursal, the company cannot recover dues from family members. Hence, life &amp; health coverage is pre-arranged on the borrower prior to releasing loan funds.</li>
             <li><strong>100% Remaining Loan Waiver:</strong> In the event of untimely death, accidental permanent disability, paralysis, or covered critical medical emergency during the loan tenure, 100% of the remaining unpaid loan balance is settled via insurance claim and waived off completely.</li>
             <li><strong>Direct Insurance Claim Payout to Nominee &amp; NOC:</strong> Over and above waiving the remaining loan balance, the insured family protection amount is transferred directly to your registered nominee's bank account, and an official No Objection Certificate (NOC) is issued confirming zero pending loan liability.</li>
             <li><strong>Sanction &amp; Insurance Paper Issuance:</strong> Detailed policy terms and full coverage benefits are formally issued inside your official Sanction Letter and Insurance Certificate once document verification is completed.</li>
@@ -887,7 +925,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
           </label>
           <label class="chk-item">
             <input type="checkbox" id="chk2" required>
-            <span>I understand why Life &amp; Health Insurance is mandatory (loan waiver + nominee payout + NOC) and agree to the Insurance Terms &amp; Conditions <b>*</b></span>
+            <span>I accept the pre-selected mandatory Life &amp; Health Insurance (loan waiver + nominee payout + NOC) and Insurance Terms &amp; Conditions <b>*</b></span>
           </label>
           <label class="chk-item">
             <input type="checkbox" id="chk3" required>
@@ -945,7 +983,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
   </section>
 </div>
 
-<!-- Corporate Footer (Strictly Bajaj Finserv Only) -->
+<!-- Corporate Footer -->
 <footer class="fo">
   <div class="wrap" style="padding:0">
     <strong>BAJAJ FINSERV</strong><br>
@@ -1236,7 +1274,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
     });
   }
 
-  /* Quick Amount & Tenure Pills (100% Interactive, Nothing Locked) */
+  /* Quick Amount & Tenure Pills */
   document.querySelectorAll('#amtPills .pill-btn').forEach(function(btn){
     btn.addEventListener('click', function(){
       document.querySelectorAll('#amtPills .pill-btn').forEach(function(b){ b.classList.remove('active'); });
@@ -1289,28 +1327,27 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
     var isOpted = true;
     var policyName = 'Bajaj Finserv Group Life & Health Credit Shield Policy';
     byId('optInsurance').value = policyName;
-    var previewIns = P > 0 ? getInsuranceSlab(P, true) : {cover: 0, fee: 0};
-    var activeIns = previewIns;
+
+    var insRefAmt = P > 0 ? P : 100000;
+    var activeIns = getInsuranceSlab(insRefAmt, true);
+
+    var coverLabel = fmtINR(activeIns.cover) + ' (' + Math.round(activeIns.cover / 100000) + ' Lakh)';
+    var feeLabel = fmtINR(activeIns.fee) + ' (Pay Before Loan)';
+
+    if(byId('s1PreInsCover')) byId('s1PreInsCover').textContent = coverLabel;
+    if(byId('s1PreInsFee')) byId('s1PreInsFee').textContent = feeLabel;
+    byId('s1InsCover').textContent = coverLabel;
+    byId('s1InsFee').textContent = feeLabel;
 
     if(byId('s4FixedInsText')){
-      byId('s4FixedInsText').textContent = P > 0
-        ? (policyName + ' – Cover: ' + fmtINR(previewIns.cover) + ' (' + Math.round(previewIns.cover / 100000) + ' Lakh) | Charge: ' + fmtINR(previewIns.fee))
-        : policyName;
-    }
-
-    if(P > 0){
-      byId('s1InsCover').textContent = fmtINR(previewIns.cover) + ' (' + Math.round(previewIns.cover / 100000) + ' Lakh)';
-      byId('s1InsFee').textContent = fmtINR(previewIns.fee) + ' (Pay Before Loan)';
-    } else {
-      byId('s1InsCover').textContent = 'Select Amount Above';
-      byId('s1InsFee').textContent = 'Select Amount Above';
+      byId('s4FixedInsText').textContent = policyName + ' – Cover: ' + coverLabel + ' | Charge: ' + fmtINR(activeIns.fee);
     }
 
     if(P <= 0 || N <= 0){
       byId('emiOut').textContent = '₹0';
       byId('intOut').textContent = '₹0';
       byId('totOut').textContent = '₹0';
-      return {P:0, N:0, annualR:annualR, emi:0, totalInt:0, totalPay:0, insOpted:isOpted, insCover:0, insFee:0, dates:dates, schedule:[]};
+      return {P:0, N:0, annualR:annualR, emi:0, totalInt:0, totalPay:0, insOpted:isOpted, insCover:activeIns.cover, insFee:activeIns.fee, dates:dates, schedule:[]};
     }
 
     var r = (annualR / 12) / 100;
@@ -1361,9 +1398,9 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       ['Tenure & Monthly EMI (10th)', c.N + ' Months  |  ' + fmtINR(c.emi) + ' / Month'],
       ['First EMI Date → Last EMI Date', c.dates.firstDueStr + '  →  ' + c.dates.lastDueStr],
       ['Total Interest & Total Repayment', 'Interest: ' + fmtINR(c.totalInt) + '  |  Total Payable: ' + fmtINR(c.totalPay)],
-      ['Insurance Policy Name (Pre-Selected)', 'Bajaj Finserv Group Life & Health Credit Shield Policy'],
+      ['Insurance Policy (Pre-Selected)', 'Bajaj Finserv Group Life & Health Credit Shield Policy'],
       ['Credit Shield Cover', fmtINR(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh) – Loan Waiver + Nominee Payout + NOC'],
-      ['Insurance Charge (Mandatory Before Disbursal)', fmtINR(c.insFee) + ' (Payable before loan transfer; kept separate from EMI)']
+      ['Insurance Charge (Pre-Shown Upfront)', fmtINR(c.insFee) + ' (Mandatory before loan transfer; kept separate from EMI)']
     ].map(function(row){
       return '<tr><td>' + row[0] + '</td><td>' + row[1] + '</td></tr>';
     }).join('');
@@ -1669,7 +1706,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       {lbl: 'LOAN PRINCIPAL', val: fmtRs(c.P), sub: rec.loanProduct, bg: [230, 242, 255], bd: [0, 102, 204], tc: [0, 102, 204]},
       {lbl: 'MONTHLY EMI (10TH)', val: fmtRs(c.emi), sub: c.N + ' Months @ 4.00% p.a.', bg: [230, 242, 255], bd: [0, 102, 204], tc: [0, 102, 204]},
       {lbl: 'CREDIT SHIELD COVER', val: fmtRs(c.insCover), sub: Math.round(c.insCover / 100000) + ' Lakh Family Cover', bg: [236, 253, 245], bd: [13, 138, 62], tc: [13, 138, 62]},
-      {lbl: 'INSURANCE CHARGE', val: fmtRs(c.insFee), sub: 'Payable Before Disbursal', bg: [254, 242, 242], bd: [220, 38, 38], tc: [185, 28, 28]}
+      {lbl: 'INSURANCE CHARGE', val: fmtRs(c.insFee), sub: 'Pre-Shown • Before Loan', bg: [254, 242, 242], bd: [220, 38, 38], tc: [185, 28, 28]}
     ];
     for(var i = 0; i < kpis.length; i++){
       var kx = 14 + (i * 46.2);
@@ -1756,9 +1793,9 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
         ['Monthly EMI & Due Day', fmtRs(c.emi) + ' / Month   (Due on 10th of Every Month)'],
         ['First EMI Date & Last EMI Date', 'First Installment: ' + c.dates.firstDueStr + '   |   Final Installment: ' + c.dates.lastDueStr],
         ['Total Interest & Total Repayment', 'Total Interest: ' + fmtRs(c.totalInt) + '   |   Total Loan Repayment: ' + fmtRs(c.totalPay)],
-        ['Insurance Policy Name (Pre-Selected)', 'Bajaj Finserv Group Life & Health Credit Shield Policy'],
+        ['Insurance Policy (Pre-Selected)', 'Bajaj Finserv Group Life & Health Credit Shield Policy (Mandatory)'],
         ['Credit Shield Cover', fmtRs(c.insCover) + ' (' + Math.round(c.insCover / 100000) + ' Lakh)  –  100% Loan Waiver + Nominee Claim + NOC'],
-        ['Insurance Charge (Mandatory Before Disbursal)', fmtRs(c.insFee) + '  (Required as no active life/health policy exists in applicant name)'],
+        ['Insurance Charge (Pre-Shown Upfront)', fmtRs(c.insFee) + '  (Mandatory before loan transfer; no option selection required)'],
         ['Registered Family Nominee', rec.nomineeName + ' (' + rec.nomineeRel + ')']
       ],
       theme: 'grid',
@@ -1782,7 +1819,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       body: [
         ['Stage 1', 'Online Application Submission', 'Applicant submits KYC identity, residential address, income, disbursement bank account, and family nominee details on the Bajaj Finserv portal. (COMPLETED)'],
         ['Stage 2', 'Detail Receipt & Verification Start', 'Complete application details are received by our Bajaj Finserv processing desk. KYC, bank account, and eligibility checks begin immediately from this stage. (IN PROGRESS)'],
-        ['Stage 3', 'Mandatory Insurance Activation', 'Because no active life & health insurance policy exists in the applicant name, the one-time insurance charge (' + fmtRs(c.insFee) + ') is completed prior to loan release.'],
+        ['Stage 3', 'Mandatory Insurance Activation', 'Because no active life & health insurance policy exists in the applicant name, the pre-selected insurance charge (' + fmtRs(c.insFee) + ') is completed prior to loan release.'],
         ['Stage 4', 'Sanction Letter, Insurance Paper & Transfer', 'Official Sanction Letter & Insurance Certificate (containing complete policy terms and full benefits) are issued, and ' + fmtRs(c.P) + ' is transferred directly to ' + rec.bankName + ' A/C ' + rec.accountNo + '.']
       ],
       theme: 'grid',
@@ -1803,8 +1840,8 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       tableWidth: 182,
       head: [['Insurance Clause', 'Complete Policy Explanation & Conditions']],
       body: [
-        ['Why Life & Health Insurance Is Required', 'This insurance applies because you do not currently have an active life & health insurance policy registered in your name. Without active life & health coverage, the company cannot disburse unsecured loan funds. If any accident, paralysis, critical medical condition, or untimely death occurs after loan disbursement, the lender recovers dues only from the registered borrower and cannot compel family members to pay remaining EMIs. Therefore, Bajaj Finserv arranges the Bajaj Finserv Group Life & Health Credit Shield Policy on the applicant prior to disbursement, for which the one-time charge of ' + fmtRs(c.insFee) + ' is payable by the customer.'],
-        ['100% Loan Waiver, Nominee Payout & NOC', '(1) Complete Remaining Loan Waiver: If any unforeseen accident, permanent disability, paralysis, critical medical emergency, or death occurs during the loan tenure, the company claims the insurance amount to waive off 100% of your remaining unpaid loan balance so your family is never burdened with EMI repayments. (2) Direct Nominee Claim Payout: The company transfers the insured family protection benefit of ' + fmtRs(c.insCover) + ' directly to your registered nominee (' + (rec.nomineeName || '-') + ' - ' + (rec.nomineeRel || '-') + '). (3) Official NOC Issuance: An official No Objection Certificate (NOC) is issued confirming zero pending loan liability. (4) Post-Approval Policy Document: Full policy terms and detailed coverage benefits are issued inside your final Sanction Letter and Insurance Certificate upon approval.'],
+        ['Pre-Selected Mandatory Policy', 'The Bajaj Finserv Group Life & Health Credit Shield Policy is pre-selected and mandatory so the applicant does not need to select any option manually. It applies because no active life & health insurance policy is registered in the applicant name, and without coverage unsecured loan funds are not disbursed. If any accident, paralysis, critical medical condition, or untimely death occurs after disbursement, dues are not forced upon family members, and the pre-shown one-time charge of ' + fmtRs(c.insFee) + ' applies prior to disbursal.'],
+        ['100% Loan Waiver, Nominee Payout & NOC', '(1) Complete Remaining Loan Waiver: If any unforeseen accident, permanent disability, paralysis, critical medical emergency, or death occurs during the loan tenure, the insurance amount is claimed to waive off 100% of your remaining unpaid loan balance so your family is never burdened with EMI repayments. (2) Direct Nominee Claim Payout: The insured family protection benefit of ' + fmtRs(c.insCover) + ' is transferred directly to your registered nominee (' + (rec.nomineeName || '-') + ' - ' + (rec.nomineeRel || '-') + '). (3) Official NOC Issuance: An official No Objection Certificate (NOC) is issued confirming zero pending loan liability. (4) Post-Approval Policy Document: Full policy terms and detailed coverage benefits are issued inside your final Sanction Letter and Insurance Certificate upon approval.'],
         ['Insurance Policy Terms & Conditions', '(1) Master policy certificate prevails regarding eligibility, waiting periods, and exclusions. (2) Claims are settled upon submission of requisite documents (death/medical certificate, valid KYC ID proof, and signed claim form) subject to insurer verification. (3) Claims arising from non-disclosure, false particulars, or excluded events may be rejected. (4) The one-time insurance charge (' + fmtRs(c.insFee) + ') is non-refundable once the policy is issued. (5) Nominee updates must be notified in writing. (6) Coverage ends upon loan closure or completion of the ' + c.N + '-month tenure, whichever is earlier.']
       ],
       theme: 'grid',
@@ -1863,7 +1900,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       head: [['Declaration Type', 'Signed Undertaking & Authorization Statement']],
       body: [
         ['Applicant Undertaking', 'I/We (' + rec.fullName + ') declare that all particulars and information given in this Application Form are true, correct, complete and up-to-date in all respects and that I/We have not withheld any information whatsoever. I/We authorise Bajaj Finserv, its employees, agents and associates to contact me/us via call, SMS, WhatsApp or email regarding loan processing and offers, confirming that TRAI NDNC rules shall not apply.'],
-        ['Formal Declaration', 'I/We state that the information given in this form shall be the basis of any loan/facility that Bajaj Finserv may grant me/us. I/We shall sign and execute all loan agreements and documents as required, and pay applicable stamp duty. I/We acknowledge that grant of the loan is at the sole discretion of Bajaj Finserv, authorise disclosure of loan data to credit bureaus and verification agencies, and agree to complete the mandatory Life & Health Insurance (' + fmtRs(c.insFee) + ') prior to disbursement.']
+        ['Formal Declaration', 'I/We state that the information given in this form shall be the basis of any loan/facility that Bajaj Finserv may grant me/us. I/We shall sign and execute all loan agreements and documents as required, and pay applicable stamp duty. I/We acknowledge that grant of the loan is at the sole discretion of Bajaj Finserv, authorise disclosure of loan data to credit bureaus and verification agencies, and agree to the pre-selected mandatory Life & Health Insurance (' + fmtRs(c.insFee) + ') prior to disbursement.']
       ],
       theme: 'grid',
       headStyles: {fillColor: [0, 76, 153], textColor: 255, fontSize: 7.4},
@@ -2004,8 +2041,7 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
   byId('submitFinalBtn').addEventListener('click', function(){
     var c = computeLoan();
     if(!byId('optInsurance').value){
-      alert('Please select a Life & Health Insurance Cover option.');
-      byId('optInsurance').focus();
+      alert('Pre-selected Life & Health Insurance detail is missing.');
       return;
     }
     if(!byId('nomineeName').value.trim() || !byId('nomineeRel').value.trim()){
@@ -2084,8 +2120,8 @@ html.dark .wa-preview-box{background:#052e16;color:#bbf7d0}
       ['Loan Amount & Tenure', fmtINR(c.P) + '  |  ' + c.N + ' Months @ 4.00% Fixed'],
       ['Monthly EMI (10th)', fmtINR(c.emi)],
       ['First EMI → Last EMI', c.dates.firstDueStr + '  →  ' + c.dates.lastDueStr],
-      ['Insurance Policy (Pre-Selected)', 'Bajaj Finserv Group Life & Health Credit Shield Policy'],
-      ['Credit Shield Cover & Charge', fmtINR(c.insCover) + ' Cover | Charge (Mandatory Before Disbursal): ' + fmtINR(c.insFee)],
+      ['Insurance Policy (Pre-Selected)', 'Bajaj Finserv Group Life & Health Credit Shield Policy (Mandatory)'],
+      ['Credit Shield Cover & Charge', fmtINR(c.insCover) + ' Cover | Charge (Pre-Shown Before Loan): ' + fmtINR(c.insFee)],
       ['Family Nominee', rec.nomineeName + ' (' + rec.nomineeRel + ')'],
       ['Bank A/C & IFSC', rec.bankName + ' (' + rec.accountNo + ' | ' + rec.ifsc + ')'],
       ['Reference Contact', rec.refName + (rec.refMobile !== '-' ? (' (+91 ' + rec.refMobile + ')') : '')]
