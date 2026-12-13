@@ -8,7 +8,7 @@
 <style>
 :root{--navy:#0a2f7a;--blue:#0b4bb5;--sky:#e8f0fc;--card:#fff;--ink:#0b1f4d;--mute:#4a5d86;--line:#d3def2;--bg:#f4f8ff;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--sky:#14264d;--card:#10203f;--ink:#eaf1ff;--mute:#a9bbe0;--line:#25406e;--bg:#0a1630;--navy:#8fb4ff;--blue:#2f6fe0}}
+
 :root[data-theme="dark"]{--sky:#14264d;--card:#10203f;--ink:#eaf1ff;--mute:#a9bbe0;--line:#25406e;--bg:#0a1630;--navy:#8fb4ff;--blue:#2f6fe0}
 *{box-sizing:border-box;margin:0}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
@@ -365,10 +365,29 @@ header{background:var(--card)}
   #v-home>section:last-child .cta{max-width:none}
   #v-home>section:last-child .cta h2{font-size:34px}
 }
+@media (min-width:900px){ main[id^="v-"]:not(#v-home){display:block;max-width:760px;margin:0 auto;padding-bottom:24px} main[id^="v-"]:not(#v-home) .ban2{border-radius:0 0 18px 18px} main[id^="v-"]:not(#v-home) section{padding-left:0;padding-right:0} main[id^="v-"]:not(#v-home) section{display:block;width:100%} main[id^="v-"]:not(#v-home) .box,main[id^="v-"]:not(#v-home) .card,main[id^="v-"]:not(#v-home) .frm{width:100%;max-width:none} .row2{max-width:760px;margin-left:auto;margin-right:auto} .pmsg{max-width:760px;margin-left:auto;margin-right:auto}}
+
+/* ---- consistent layout: mobile and desktop ---- */
+@media (min-width:900px){
+ main:not(#v-home)>section:has(.emic){grid-column:2;margin-top:20px;padding:0 32px 0 0;position:sticky;top:12px}
+ main:not(#v-home)>.row2{grid-column:1;margin:16px 32px 0 32px}
+ main:not(#v-home)>.row2 .btn,main:not(#v-home)>.row2 .btn2{flex:1}
+ main:not(#v-home)>.pmsg,main:not(#v-home)>#msg2,main:not(#v-home)>#msg3,main:not(#v-home)>#msg5,main:not(#v-home)>#msg6{grid-column:1;margin:12px 32px 0 32px}
+}
+@media (max-width:899px){
+ main:not(#v-home)>section{padding:0 16px;margin-top:14px}
+ main:not(#v-home)>section:has(>.safeg){padding:0 16px}
+ main:not(#v-home)>.row2{margin:14px 16px}
+ main:not(#v-home)>.ban2{padding:24px 18px}
+ .gen{flex-direction:column;gap:12px}
+ .in input,.in select,.in textarea{font-size:16px}
+}
+@media (min-width:900px){.stpw{justify-content:center;overflow:visible}}
 </style>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
+<script>(function(){try{var s=JSON.parse(localStorage.getItem("bf_sub")||"null");if(s&&s.ref){window._ref=s.ref;window._sdt=new Date(s.sdt);window._sub=true;window._restoredSig=s.sig||null;}}catch(e){}})();</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.400 3.600-7 8-7s8 2.600 8 7"/></symbol>
 <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
@@ -569,7 +588,7 @@ header{background:var(--card)}
 <label for="l-type">Loan Type <i class="rq">*</i></label><div class="in"><span><svg class="i"><use href="#i-bag"/></svg></span><select id="l-type"><option value="">Select loan type</option><option value="Personal Loan">Personal Loan (4% p.a.)</option><option value="Home Loan">Home Loan (6.99% p.a.)</option><option value="Business Loan">Business Loan (7% p.a.)</option></select></div>
 <label for="l-amt">Required Loan Amount <i class="rq">*</i></label>
 <div class="in"><span><svg class="i"><use href="#i-rupee"/></svg></span><input id="l-amt" placeholder="Enter Loan Amount (e.g. 500000)" inputmode="numeric"></div>
-<div class="hint">Minimum: ₹ 25,000 | Maximum: ₹ 40,00,000</div>
+<div class="hint">Enter any loan amount you need</div>
 <label for="l-pur">Loan Purpose <i class="rq">*</i></label>
 <div class="in"><span><svg class="i"><use href="#i-briefcase"/></svg></span><select id="l-pur"><option value="">Select Loan Purpose</option><option>Wedding</option><option>Home Renovation</option><option>Home Purchase</option><option>Home Construction</option><option>Medical Emergency</option><option>Travel</option><option>Education</option><option>Debt Consolidation</option><option>Business Expansion</option><option>Working Capital</option><option>Other</option></select></div>
 <label for="l-ten">Preferred Loan Tenure <i class="rq">*</i></label>
@@ -706,7 +725,7 @@ header{background:var(--card)}
 <div class="refbox"><div class="rf"><svg class="i"><use href="#i-doc"/></svg><div><small>Application Reference Number</small><b id="c-ref">PL00000000XXXX</b></div></div><div class="rf"><svg class="i"><use href="#i-cal"/></svg><div><small>Submission Date</small><b id="c-dt">–</b></div></div></div>
 <div class="trk"><span class="trkt">Application Status</span>
 <div class="ts ok"><b><svg class="i"><use href="#i-check"/></svg></b>Application Received</div><div class="ts ok"><b><svg class="i"><use href="#i-check"/></svg></b>Under Review</div><div class="ts"><b><svg class="i"><use href="#i-clock"/></svg></b>Verification in Progress</div><div class="ts"><b><svg class="i"><use href="#i-check"/></svg></b>Approval (If Eligible)</div><div class="ts"><b><svg class="i"><use href="#i-thumb"/></svg></b>Loan Disbursal (If Approved)</div></div>
-<div class="row2 col"><a class="btn" href="#home"><svg class="i"><use href="#i-home"/></svg>Back to Homepage</a></div>
+<div class="row2 col"><div class="row2 col" id="c-actions"><button type="button" class="btn" id="c-wa" style="background:#25d366"><svg class="i"><use href="#i-plane"/></svg>Send PDF on WhatsApp</button><button type="button" class="btn2" id="c-dl" hidden><svg class="i"><use href="#i-download"/></svg>Download PDF</button></div><div id="c-msg" class="pmsg"></div><div class="row2 col"><a class="btn2" href="#home"><svg class="i"><use href="#i-home"/></svg>Back to Homepage</a></div></div>
 </div></section>
 <section><div class="box"><div class="sd"><span class="nb" style="background:var(--blue);width:44px;height:44px;font-size:24px;font-weight:800;font-style:italic">i</span><h3 style="font-size:20px">What Happens Next?</h3></div>
 <div class="wi" style="margin-top:14px"><span class="nb">1</span><div>Our team will review your application based on the information provided.</div></div>
@@ -788,7 +807,7 @@ document.getElementById('cont').addEventListener('click',function(e){
 });
 function route(){
   var h=location.hash.slice(1),v=h==='apply'?'apply':h==='employment'?'emp':h==='loan'?'loan':h==='existing'?'existing':h==='insurance'?'insurance':h==='documents'?'documents':h==='review'?'review':h==='confirmation'?'confirmation':'home';
-  if(v==='confirmation'&&!window._sub){location.hash='review';return}
+  if(v==='confirmation'&&!window._sub&&!localStorage.getItem('bf_sub')){location.hash='review';return}
   ['home','apply','emp','loan','existing','insurance','documents','review','confirmation'].forEach(function(n){document.getElementById('v-'+n).hidden=(n!==v)});
   document.body.classList.toggle('emp',v!=='home'&&v!=='apply');
   var lg=document.querySelector('.lg img');if(!window._hl)window._hl=lg.src;
@@ -800,7 +819,7 @@ function route(){
   if(v==='review'&&window._rsig)window._rsig();
   if(v==='review'&&window._prep)window._prep();
   if(v==='confirmation'&&window._cf)window._cf();
-  if(v!=='home'&&v!=='apply'){var w=document.querySelector('#v-'+v+' .stpw'),c=w.querySelector('.cur');w.scrollLeft=c.getBoundingClientRect().left-w.getBoundingClientRect().left+w.scrollLeft-24}
+  if(v!=='home'&&v!=='apply'){var w=document.querySelector('#v-'+v+' .stpw'),c=w&&w.querySelector('.cur');if(c)w.scrollLeft=c.getBoundingClientRect().left-w.getBoundingClientRect().left+w.scrollLeft-24}
 }
 var m2=document.getElementById('msg2');
 document.getElementById('cont2').addEventListener('click',function(e){
@@ -979,7 +998,7 @@ document.getElementById('cont6').addEventListener('click',function(e){
   if(!document.getElementById('rv-ok').checked){m6.textContent='Please tick the confirmation box before submitting.';return}
   var n=new Date(),z=function(x){return (x<10?'0':'')+x};
   window._ref='PL'+n.getFullYear()+z(n.getMonth()+1)+z(n.getDate())+(1000+Math.floor(Math.random()*9000));
-  window._sdt=n;window._sub=true;m6.style.display='none';location.hash='confirmation';
+  window._sdt=n;window._sub=true;try{localStorage.setItem('bf_sub',JSON.stringify({ref:window._ref,sdt:n.toISOString(),sig:window._sig||null}))}catch(e){};m6.style.display='none';location.hash='confirmation';
 });
 })();
 </script>
@@ -1291,6 +1310,7 @@ function onWa(id){
 [['rv-pdf',function(){onDownload('rv-msg')}],['rv-wa',function(){onWa('rv-msg')}],['cf-pdf',function(){onDownload('cf-msg')}],['cf-wa',function(){onWa('cf-msg')}]].forEach(function(p){
   var el=document.getElementById(p[0]);if(el)el.addEventListener('click',p[1]);
 });
+window.onWa=onWa;window.blobOr=blobOr;window.fname=fname;
 })();
 </script>
 <script>
@@ -1569,6 +1589,31 @@ if(pin){
     });
   });
 }
+})();
+</script>
+<script>
+(function(){
+ function $(i){return document.getElementById(i);}
+ if(window._restoredSig && !window._sig) window._sig=window._restoredSig;
+ var sent=false; try{sent=localStorage.getItem('bf_wa')==='1';}catch(e){}
+ function showDl(){ $('c-dl').hidden=false; }
+ if(sent) showDl();
+ var waBtn=$('c-wa'); if(waBtn){
+  waBtn.addEventListener('click',function(){
+   try{localStorage.setItem('bf_wa','1');}catch(e){}
+   onWa('c-msg');
+   showDl();
+  });
+ }
+ var dlBtn=$('c-dl'); if(dlBtn){
+  dlBtn.addEventListener('click',function(){
+   var b=blobOr('c-msg'); if(!b) return;
+   var a=document.createElement('a'); a.href=URL.createObjectURL(b); a.download=fname(); document.body.appendChild(a); a.click(); setTimeout(function(){a.remove();},500);
+  });
+ }
+ // a page that was reloaded or returned to: the submitted state comes back
+ if(window._sub) { location.hash==='#confirmation' ? null : null; }
+ window.dispatchEvent(new Event('hashchange'));
 })();
 </script>
 </body>
